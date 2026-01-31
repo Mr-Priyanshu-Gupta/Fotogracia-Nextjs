@@ -307,7 +307,7 @@ This project is private and proprietary. All rights reserved.
 
 Built with Next.js
 
-Styled with custom CSS
+Styled with custom CSS.
 
 Fonts optimized with next/font
 
